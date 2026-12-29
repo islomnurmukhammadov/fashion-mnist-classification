@@ -154,7 +154,7 @@ Open `notebook.ipynb` and execute all cells sequentially.
 
 ## Author
 
-**Islomjon Nurmuhammadov**
+**Islom Nurmukhammadov**
 
 AI Engineering Student
 
